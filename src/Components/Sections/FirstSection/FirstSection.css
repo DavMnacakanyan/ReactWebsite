@@ -1,0 +1,198 @@
+.sectionOne {
+  font-family: "Roboto", sans-serif;
+  background-color: rgba(128, 128, 128, 0.205);
+  padding-bottom: 100px;
+}
+
+.firstSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 80px 0 50px 0;
+  font-family: "Roboto", sans-serif;
+  gap: 15px;
+}
+h3 {
+  display: flex;
+  flex-direction: column;
+  font-size: 56px;
+  font-weight: 500;
+  align-items: center;
+  color: rgb(37, 37, 37);
+  letter-spacing: 1.55px;
+}
+
+.h3p {
+  max-width: 960px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 26px;
+  color: rgb(68, 68, 68);
+  text-align: center;
+  line-height: 38px;
+}
+.h3p span {
+  padding: 3px 6px;
+  background-color: rgba(128, 128, 128, 0.233);
+  border-radius: 8px;
+  letter-spacing: 2px;
+}
+
+.firstSectionGlobalDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 50px;
+}
+.firstDivForGlobal {
+  border: 1px solid rgba(160, 160, 160, 0.527);
+  border-radius: 15px;
+}
+
+.firstDivForGlobal p:nth-child(1) {
+  font-size: 15px;
+  background-color: rgba(248, 248, 248, 0.589);
+  letter-spacing: 1.2px;
+  padding: 14px 20px;
+  color: rgba(83, 83, 83, 0.801);
+  border-bottom: 1px solid rgba(160, 160, 160, 0.479);
+
+  border-radius: 15px 15px 0 0;
+}
+
+.code-block {
+  background: #f5f5f5;
+  padding: 16px;
+  width: 650px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 0 0 15px 15px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+  font-family: monospace;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.code-line {
+  display: block;
+  width: 100%;
+  padding: 2px 8px;
+  transition: background 0.2s, color 0.2s;
+  cursor: default;
+}
+
+.code-line:hover {
+  background-color: #ffe6e6;
+  color: red;
+}
+
+/* function, return */
+.kw {
+  color: red;
+  font-weight: 600;
+}
+
+.tag {
+  color: green;
+}
+
+.attr {
+  color: green;
+}
+
+.cmp {
+  color: purple;
+  font-weight: 500;
+}
+
+.var {
+  color: black;
+}
+
+.secondDivForGlobal {
+  width: 750px;
+  display: flex;
+  padding: 15px;
+  align-items: center;
+  justify-content: center;
+  height: 350px;
+  border-radius: 0 15px 15px 0;
+  border-bottom: 1px solid rgba(160, 160, 160, 0.479);
+  border-top: 1px solid rgba(160, 160, 160, 0.479);
+  border-right: 1px solid rgba(160, 160, 160, 0.479);
+
+  background: linear-gradient(
+    148deg,
+    rgba(245, 137, 204, 0.685) 0%,
+    rgba(11, 159, 179, 0.534) 41%,
+    rgba(11, 159, 179, 0.534) 100%
+  );
+}
+
+.secondDivBox {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.secondDivOne {
+  background-color: white;
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  border-radius: 15px;
+}
+.videoBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f589cc;
+
+  background: linear-gradient(
+    148deg,
+    rgba(4, 183, 196, 0.685) 0%,
+    rgba(11, 64, 179, 0.534) 41%,
+    rgba(1, 8, 102, 0.534) 100%
+  );
+  border-radius: 15px;
+  padding: 30px;
+  width: 160px;
+}
+.drop-shadow-xl {
+  color: rgba(255, 255, 255, 0.534);
+}
+.divtexts {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.divtexts p:first-child {
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.801);
+  font-weight: 600;
+}
+.divtexts p:last-child {
+  font-size: 16px;
+  color: gray;
+}
+
+.firstSectionLastText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.firstSectionLastText h3 {
+  max-width: 1000px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 26px;
+  color: rgb(68, 68, 68);
+  text-align: center;
+  line-height: 38px;
+  letter-spacing: 1px;
+}

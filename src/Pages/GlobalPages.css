@@ -1,0 +1,155 @@
+.learn-page {
+  display: flex;
+  width: 100%;
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  gap: 24px;
+}
+
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  background-color: #ffffff;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #24292f;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #24292f;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+  margin-bottom: 4px;
+}
+
+.menu-section:hover {
+  background-color: #f6f8fa;
+  color: #0366d6;
+}
+
+.menu-section::after {
+  content: "▶";
+  font-size: 0.7rem;
+  transition: transform 0.3s ease;
+}
+
+.menu-section.open::after {
+  transform: rotate(90deg);
+}
+
+.sub-list {
+  list-style: none;
+  padding-left: 20px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.sub-list.visible {
+  max-height: 500px;
+}
+
+.sub-list-item {
+  padding: 6px 12px;
+  cursor: pointer;
+  color: #586069;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.sub-list-item:hover {
+  background-color: #f1f4f8;
+  color: #0366d6;
+}
+
+.content {
+  min-width: 0;
+  flex-grow: 1;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  margin: 24px;
+  box-shadow: 0 1px 6px rgba(27, 31, 35, 0.12);
+}
+.profile {
+  width: 320px;
+  margin: 120px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.content-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #24292f;
+}
+
+.content-text {
+  font-size: 24px;
+  line-height: 1.7;
+  color: #24292f;
+}
+
+.RegButtons {
+  padding: 8px;
+  margin-top: 10px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  color: #6d6df8;
+  border-radius: 5px;
+  font-weight: 500;
+  border: 1px solid #6d6df8;
+  justify-content: center;
+}
+
+.RegButtons:hover {
+  background-color: #eaeaff75;
+}
+
+@media (max-width: 900px) {
+  .learn-page {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-right: none;
+    border-bottom: 1px solid #e1e4e8;
+  }
+
+  .content {
+    margin: 16px;
+    padding: 24px;
+  }
+}
+

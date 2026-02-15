@@ -1,0 +1,75 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 110px 0 150px 0;
+  gap: 30px;
+  border-bottom: 1px solid rgba(68, 68, 68, 0.26);
+}
+.logoMenu {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+.headerLogo {
+  width: 125px;
+  height: 125px;
+  animation: spin 20s linear infinite;
+}
+h1 {
+  font-size: 60px;
+  font-family: "Roboto", sans-serif;
+  letter-spacing: 1.25px;
+  color: rgba(0, 0, 0, 0.815);
+  font-weight: 500;
+}
+h2 {
+  color: rgba(22, 22, 22, 0.801);
+  font-size: 34px;
+  font-family: "Roboto", sans-serif;
+  letter-spacing: 1.1px;
+  font-weight: 450;
+}
+
+.firstHeaderBtns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.firstHeaderBtns a:first-child {
+  background-color: steelblue;
+  color: white;
+}
+.firstHeaderBtns a:first-child:hover{
+  background-color: rgba(70, 131, 180, 0.829);
+
+}
+.firstHeaderBtns a:last-child {
+  color: black;
+  border: 1px solid rgba(128, 128, 128, 0.26);
+}
+.firstHeaderBtns a:last-child:hover{
+ background-color: rgba(209, 209, 209, 0.26); 
+}
+.firstHeaderBtns a {
+  font-family: "Roboto", sans-serif;
+  letter-spacing: 1.01px;
+  border-radius: 30px;
+  padding: 15px 24px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

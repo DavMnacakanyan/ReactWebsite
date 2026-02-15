@@ -1,0 +1,113 @@
+a,
+p {
+  font-family: "Roboto", sans-serif;
+}
+a {
+  text-decoration: none;
+}
+.logotip {
+  width: 45px;
+  height: 45px;
+}
+
+nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  font-family: "Roboto", sans-serif;
+  background-color: white;
+}
+.navDiv {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 10px;
+  margin-right: 20px;
+}
+.versionA {
+  color: rgba(99, 99, 99, 0.781);
+  font-weight: 600;
+  font-size: 14.5px;
+  letter-spacing: 1.05px;
+}
+.versionA:hover {
+  color: steelblue;
+  border-bottom: 1px solid steelblue;
+}
+.navDivSecond {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.searchDivSecond a:first-child {
+  background-color: rgb(255 255 255);
+  color: rgba(128, 128, 128, 0.726);
+  font-weight: 600;
+  border-radius: 8px;
+  letter-spacing: 1.8px;
+  padding: 4px 8px;
+  font-size: 13px;
+}
+.searchDivSecond a:last-child {
+  background-color: rgb(255 255 255);
+  color: rgba(128, 128, 128, 0.726);
+  font-weight: 600;
+
+  border-radius: 8px;
+  font-size: 12px;
+  padding: 5px 8px;
+}
+.searchDivSecond {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.navDivSecond a {
+  font-size: 17px;
+  letter-spacing: 1.1px;
+  color: rgb(58, 58, 58);
+  padding: 5px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.navDivSecond a:hover {
+  background-color: rgba(192, 192, 192, 0.411);
+  padding: 12px 10px;
+  border-radius: 25px;
+}
+.navDivSecond a:nth-child(5):hover {
+  padding: 5px 10px;
+}
+.navDivSecond a:nth-child(6):hover {
+  padding: 5px 10px;
+}
+.navDivSecond a:nth-child(7):hover {
+  padding: 5px 10px;
+}
+.searchBtnFirst {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 12px;
+}
+
+.searchBtn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: rgba(201, 201, 201, 0.192);
+  padding: 10px 20px;
+  border-radius: 25px;
+  width: 100%;
+  border: 3px solid white;
+  gap: 5px;
+  color: rgba(128, 128, 128, 0.726);
+  letter-spacing: 1.2px;
+}
+.searchBtn:focus {
+  border: 3px solid steelblue;
+}
